@@ -7,6 +7,7 @@ import com.infernalwhaler.springbootblogrestapi.payload.LoginDto;
 import com.infernalwhaler.springbootblogrestapi.payload.SignUpDto;
 import com.infernalwhaler.springbootblogrestapi.repository.IRoleRepository;
 import com.infernalwhaler.springbootblogrestapi.repository.IUserRepository;
+import com.infernalwhaler.springbootblogrestapi.security.JwtTokenProvider;
 import com.infernalwhaler.springbootblogrestapi.service.IAuthService;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.authentication.AuthenticationManager;
@@ -32,12 +33,18 @@ public class AuthServiceImpl implements IAuthService {
     private final IUserRepository userRepository;
     private final IRoleRepository roleRepository;
     private final PasswordEncoder passwordEncoder;
+    private final JwtTokenProvider jwtTokenProvider;
 
-    public AuthServiceImpl(AuthenticationManager authenticationManager, IUserRepository userRepository, IRoleRepository roleRepository, PasswordEncoder passwordEncoder) {
+    public AuthServiceImpl(AuthenticationManager authenticationManager,
+                           IUserRepository userRepository,
+                           IRoleRepository roleRepository,
+                           PasswordEncoder passwordEncoder,
+                           JwtTokenProvider jwtTokenProvider) {
         this.authenticationManager = authenticationManager;
         this.userRepository = userRepository;
         this.roleRepository = roleRepository;
         this.passwordEncoder = passwordEncoder;
+        this.jwtTokenProvider = jwtTokenProvider;
     }
 
     /**
@@ -53,7 +60,9 @@ public class AuthServiceImpl implements IAuthService {
 
         SecurityContextHolder.getContext().setAuthentication(authentication);
 
-        return "User Logged-in Successfully";
+        final String token = jwtTokenProvider.generateJwtToken(authentication);
+
+        return "User Logged-in Successfully : " + token;
     }
 
     /**

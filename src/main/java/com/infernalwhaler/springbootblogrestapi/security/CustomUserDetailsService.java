@@ -1,4 +1,4 @@
-package com.infernalwhaler.springbootblogrestapi.service.impl;
+package com.infernalwhaler.springbootblogrestapi.security;
 
 import com.infernalwhaler.springbootblogrestapi.model.User;
 import com.infernalwhaler.springbootblogrestapi.repository.IUserRepository;

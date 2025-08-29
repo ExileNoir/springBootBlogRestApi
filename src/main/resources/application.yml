@@ -7,3 +7,11 @@ logging:
   file:
     name: log/application.log
 
+
+security :
+  jwt :
+    secret-key : fae270c8c4f0eaedc038571c0654563ecc49aa27f07cbefbff09c3bcbde45a43
+    expiration : 1500000 # minutes
+
+
+

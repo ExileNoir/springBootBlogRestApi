@@ -1,5 +1,6 @@
 package com.infernalwhaler.springbootblogrestapi.controller;
 
+import com.infernalwhaler.springbootblogrestapi.payload.JwtAuthResponseDto;
 import com.infernalwhaler.springbootblogrestapi.payload.LoginDto;
 import com.infernalwhaler.springbootblogrestapi.payload.SignUpDto;
 import com.infernalwhaler.springbootblogrestapi.service.IAuthService;
@@ -20,18 +21,21 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/auth")
 public class AuthController {
 
-    private IAuthService authService;
+    private final IAuthService authService;
 
     public AuthController(IAuthService authService) {
         this.authService = authService;
     }
 
     @PostMapping(value = {"/login", "/signin"})
-    public ResponseEntity<String> login(@RequestBody final LoginDto loginDto) {
-        return ResponseEntity.ok(authService.login(loginDto));
+    public ResponseEntity<JwtAuthResponseDto> login(@RequestBody final LoginDto loginDto) {
+        final JwtAuthResponseDto jwtAuthResponse = new JwtAuthResponseDto();
+        jwtAuthResponse.setAccessToken(authService.login(loginDto));
+
+        return ResponseEntity.ok(jwtAuthResponse);
     }
 
-    @PostMapping(value = {"/signup","/register"})
+    @PostMapping(value = {"/signup", "/register"})
     public ResponseEntity<String> signUp(@RequestBody final SignUpDto signUpDto) {
         return new ResponseEntity<>(authService.signUp(signUpDto), HttpStatus.CREATED);
     }

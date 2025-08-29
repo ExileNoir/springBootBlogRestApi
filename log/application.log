@@ -147,3 +147,177 @@ org.springframework.security.authentication.BadCredentialsException: Bad credent
 2025-08-03T22:15:48.788+02:00 DEBUG 31608 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/posts
 2025-08-03T22:15:48.788+02:00 DEBUG 31608 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/posts
 2025-08-03T22:15:48.804+02:00 DEBUG 31608 --- [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T10:29:49.906+02:00  INFO 40176 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Starting SpringbootBlogRestApiApplication using Java 21 with PID 40176 (D:\Steven\PROJECTS\Spring\springboot-blog-rest-api\target\classes started by Steven in D:\Steven\PROJECTS\Spring\springboot-blog-rest-api)
+2025-08-29T10:29:49.907+02:00  INFO 40176 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : The following 1 profile is active: "dev"
+2025-08-29T10:29:49.950+02:00  INFO 40176 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-29T10:29:49.950+02:00  INFO 40176 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-29T10:29:50.553+02:00  INFO 40176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-29T10:29:50.614+02:00  INFO 40176 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 4 JPA repository interfaces.
+2025-08-29T10:29:51.126+02:00  INFO 40176 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-29T10:29:51.134+02:00  INFO 40176 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-29T10:29:51.134+02:00  INFO 40176 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-08-29T10:29:51.180+02:00  INFO 40176 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-29T10:29:51.181+02:00  INFO 40176 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1231 ms
+2025-08-29T10:29:51.322+02:00  INFO 40176 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-29T10:29:51.371+02:00  INFO 40176 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-08-29T10:29:51.524+02:00  WARN 40176 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-08-29T10:29:51.613+02:00  INFO 40176 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-29T10:29:51.726+02:00  INFO 40176 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2867e888
+2025-08-29T10:29:51.728+02:00  INFO 40176 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-29T10:29:51.778+02:00  INFO 40176 --- [restartedMain] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2025-08-29T10:29:52.536+02:00  INFO 40176 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-29T10:29:52.544+02:00  INFO 40176 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T10:29:53.080+02:00  WARN 40176 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-29T10:29:53.381+02:00  INFO 40176 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@74f4fc57, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7ed89bf7, org.springframework.security.web.context.SecurityContextHolderFilter@4aed2e26, org.springframework.security.web.header.HeaderWriterFilter@7ecf0409, org.springframework.security.web.authentication.logout.LogoutFilter@45098c37, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@641dc771, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@199a7b59, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6245c593, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1761fdc5, org.springframework.security.web.access.ExceptionTranslationFilter@6ef268b6, org.springframework.security.web.access.intercept.AuthorizationFilter@686f87c0]
+2025-08-29T10:29:53.582+02:00  INFO 40176 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-29T10:29:53.619+02:00  INFO 40176 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-29T10:29:53.627+02:00  INFO 40176 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Started SpringbootBlogRestApiApplication in 4.105 seconds (process running for 4.83)
+2025-08-29T10:30:02.749+02:00  INFO 40176 --- [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-29T10:30:02.750+02:00  INFO 40176 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-29T10:30:02.750+02:00  INFO 40176 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-08-29T10:30:02.756+02:00 DEBUG 40176 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/posts/10
+2025-08-29T10:30:02.772+02:00 DEBUG 40176 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/posts/10
+2025-08-29T10:30:02.943+02:00 DEBUG 40176 --- [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T10:30:28.902+02:00 DEBUG 40176 --- [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/posts
+2025-08-29T10:30:28.903+02:00 DEBUG 40176 --- [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /api/posts
+2025-08-29T10:30:28.977+02:00 DEBUG 40176 --- [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T10:30:38.065+02:00 DEBUG 40176 --- [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/posts/4/comments
+2025-08-29T10:30:38.066+02:00 DEBUG 40176 --- [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /api/posts/4/comments
+2025-08-29T10:30:38.102+02:00 DEBUG 40176 --- [http-nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T10:30:44.862+02:00 DEBUG 40176 --- [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/posts/10/comments
+2025-08-29T10:30:44.863+02:00 DEBUG 40176 --- [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/posts/10/comments
+2025-08-29T10:30:44.867+02:00 DEBUG 40176 --- [http-nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T10:30:49.791+02:00  INFO 40176 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T10:30:49.794+02:00  INFO 40176 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-29T10:30:49.803+02:00  INFO 40176 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-29T12:02:16.931+02:00  INFO 11552 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Starting SpringbootBlogRestApiApplication using Java 21 with PID 11552 (D:\Steven\PROJECTS\Spring\springboot-blog-rest-api\target\classes started by Steven in D:\Steven\PROJECTS\Spring\springboot-blog-rest-api)
+2025-08-29T12:02:16.934+02:00  INFO 11552 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : The following 1 profile is active: "dev"
+2025-08-29T12:02:16.986+02:00  INFO 11552 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-29T12:02:16.986+02:00  INFO 11552 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-29T12:02:17.835+02:00  INFO 11552 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-29T12:02:17.921+02:00  INFO 11552 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 4 JPA repository interfaces.
+2025-08-29T12:02:18.708+02:00  INFO 11552 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-29T12:02:18.719+02:00  INFO 11552 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-29T12:02:18.720+02:00  INFO 11552 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-08-29T12:02:18.817+02:00  INFO 11552 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-29T12:02:18.817+02:00  INFO 11552 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1831 ms
+2025-08-29T12:02:19.027+02:00  INFO 11552 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-29T12:02:19.126+02:00  INFO 11552 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-08-29T12:02:19.403+02:00  WARN 11552 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-08-29T12:02:19.543+02:00  INFO 11552 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-29T12:02:19.797+02:00  INFO 11552 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@22853e01
+2025-08-29T12:02:19.800+02:00  INFO 11552 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-29T12:02:19.896+02:00  INFO 11552 --- [restartedMain] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2025-08-29T12:02:21.331+02:00  INFO 11552 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-29T12:02:21.342+02:00  INFO 11552 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T12:02:22.037+02:00  WARN 11552 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-29T12:02:22.426+02:00  INFO 11552 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@161ae780, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@75652bd7, org.springframework.security.web.context.SecurityContextHolderFilter@2ad5f3fa, org.springframework.security.web.header.HeaderWriterFilter@6560e5d6, org.springframework.security.web.authentication.logout.LogoutFilter@155fe1f7, com.infernalwhaler.springbootblogrestapi.security.JwtAuthenticationFilter@2b0f861b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6e01214c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@686f87c0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@49360aaa, org.springframework.security.web.session.SessionManagementFilter@3f603178, org.springframework.security.web.access.ExceptionTranslationFilter@1019d1f9, org.springframework.security.web.access.intercept.AuthorizationFilter@140ee246]
+2025-08-29T12:02:22.986+02:00  INFO 11552 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-29T12:02:23.025+02:00  INFO 11552 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-29T12:02:23.031+02:00  INFO 11552 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Started SpringbootBlogRestApiApplication in 6.607 seconds (process running for 7.583)
+2025-08-29T12:02:53.428+02:00  INFO 11552 --- [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-29T12:02:53.429+02:00  INFO 11552 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-29T12:02:53.430+02:00  INFO 11552 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-29T12:02:53.438+02:00 DEBUG 11552 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/signin
+2025-08-29T12:02:53.447+02:00 DEBUG 11552 --- [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T12:02:53.447+02:00 DEBUG 11552 --- [http-nio-8080-exec-3] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A69ABC73877FE682A3D33ACEDE4F222B
+2025-08-29T12:02:53.463+02:00 DEBUG 11552 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/signin
+2025-08-29T12:02:53.905+02:00 DEBUG 11552 --- [http-nio-8080-exec-3] o.s.s.a.dao.DaoAuthenticationProvider    : Failed to find user 'ExileNoir'
+2025-08-29T12:02:53.951+02:00  WARN 11552 --- [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2025-08-29T12:03:19.152+02:00 DEBUG 11552 --- [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/signin
+2025-08-29T12:03:19.152+02:00 DEBUG 11552 --- [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T12:03:19.152+02:00 DEBUG 11552 --- [http-nio-8080-exec-4] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A69ABC73877FE682A3D33ACEDE4F222B
+2025-08-29T12:03:19.152+02:00 DEBUG 11552 --- [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/signin
+2025-08-29T12:03:19.269+02:00 DEBUG 11552 --- [http-nio-8080-exec-4] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2025-08-29T12:04:44.136+02:00  INFO 11552 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T12:04:44.138+02:00  INFO 11552 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-29T12:04:44.144+02:00  INFO 11552 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-29T12:04:49.888+02:00  INFO 8800 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Starting SpringbootBlogRestApiApplication using Java 21 with PID 8800 (D:\Steven\PROJECTS\Spring\springboot-blog-rest-api\target\classes started by Steven in D:\Steven\PROJECTS\Spring\springboot-blog-rest-api)
+2025-08-29T12:04:49.890+02:00  INFO 8800 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : The following 1 profile is active: "dev"
+2025-08-29T12:04:49.937+02:00  INFO 8800 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-29T12:04:49.937+02:00  INFO 8800 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-29T12:04:50.530+02:00  INFO 8800 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-29T12:04:50.587+02:00  INFO 8800 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 4 JPA repository interfaces.
+2025-08-29T12:04:51.197+02:00  INFO 8800 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-29T12:04:51.214+02:00  INFO 8800 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-29T12:04:51.216+02:00  INFO 8800 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-08-29T12:04:51.319+02:00  INFO 8800 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-29T12:04:51.320+02:00  INFO 8800 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1382 ms
+2025-08-29T12:04:51.562+02:00  INFO 8800 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-29T12:04:51.635+02:00  INFO 8800 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-08-29T12:04:51.844+02:00  WARN 8800 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-08-29T12:04:52.006+02:00  INFO 8800 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-29T12:04:52.179+02:00  INFO 8800 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5aca2dd8
+2025-08-29T12:04:52.180+02:00  INFO 8800 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-29T12:04:52.232+02:00  INFO 8800 --- [restartedMain] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2025-08-29T12:04:53.024+02:00  INFO 8800 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-29T12:04:53.033+02:00  INFO 8800 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T12:04:53.558+02:00  WARN 8800 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-29T12:04:53.808+02:00  INFO 8800 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4b525187, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3d98ca76, org.springframework.security.web.context.SecurityContextHolderFilter@6335501, org.springframework.security.web.header.HeaderWriterFilter@626ef324, org.springframework.security.web.authentication.logout.LogoutFilter@2d1c0796, com.infernalwhaler.springbootblogrestapi.security.JwtAuthenticationFilter@55d1868a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@28945364, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@67e7bc74, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@a15bd8c, org.springframework.security.web.session.SessionManagementFilter@1761fdc5, org.springframework.security.web.access.ExceptionTranslationFilter@6729d172, org.springframework.security.web.access.intercept.AuthorizationFilter@3e0916a5]
+2025-08-29T12:04:54.009+02:00  INFO 8800 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-29T12:04:54.044+02:00  INFO 8800 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-29T12:04:54.052+02:00  INFO 8800 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Started SpringbootBlogRestApiApplication in 4.565 seconds (process running for 5.174)
+2025-08-29T12:05:02.989+02:00  INFO 8800 --- [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-29T12:05:02.990+02:00  INFO 8800 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-29T12:05:02.992+02:00  INFO 8800 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-08-29T12:05:03.019+02:00 DEBUG 8800 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/signin
+2025-08-29T12:05:03.034+02:00 DEBUG 8800 --- [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T12:05:03.034+02:00 DEBUG 8800 --- [http-nio-8080-exec-3] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A69ABC73877FE682A3D33ACEDE4F222B
+2025-08-29T12:05:03.047+02:00 DEBUG 8800 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/signin
+2025-08-29T12:05:03.514+02:00 DEBUG 8800 --- [http-nio-8080-exec-3] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2025-08-29T12:05:23.468+02:00  INFO 8800 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T12:05:23.470+02:00  INFO 8800 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-29T12:05:23.476+02:00  INFO 8800 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-29T12:05:30.636+02:00  INFO 47008 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Starting SpringbootBlogRestApiApplication using Java 21 with PID 47008 (D:\Steven\PROJECTS\Spring\springboot-blog-rest-api\target\classes started by Steven in D:\Steven\PROJECTS\Spring\springboot-blog-rest-api)
+2025-08-29T12:05:30.638+02:00  INFO 47008 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : The following 1 profile is active: "dev"
+2025-08-29T12:05:30.679+02:00  INFO 47008 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-29T12:05:30.679+02:00  INFO 47008 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-29T12:05:31.591+02:00  INFO 47008 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-29T12:05:31.652+02:00  INFO 47008 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 4 JPA repository interfaces.
+2025-08-29T12:05:32.207+02:00  INFO 47008 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-29T12:05:32.216+02:00  INFO 47008 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-29T12:05:32.216+02:00  INFO 47008 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-08-29T12:05:32.271+02:00  INFO 47008 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-29T12:05:32.271+02:00  INFO 47008 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1591 ms
+2025-08-29T12:05:32.378+02:00  INFO 47008 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-29T12:05:32.420+02:00  INFO 47008 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-08-29T12:05:32.572+02:00  WARN 47008 --- [restartedMain] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-08-29T12:05:32.718+02:00  INFO 47008 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-29T12:05:32.962+02:00  INFO 47008 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4c783b
+2025-08-29T12:05:32.964+02:00  INFO 47008 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-29T12:05:33.051+02:00  INFO 47008 --- [restartedMain] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQLDialect
+2025-08-29T12:05:34.033+02:00  INFO 47008 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-29T12:05:34.041+02:00  INFO 47008 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T12:05:34.913+02:00  WARN 47008 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-29T12:05:35.324+02:00  INFO 47008 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2d1c0796, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4bfd10cd, org.springframework.security.web.context.SecurityContextHolderFilter@1588ae0e, org.springframework.security.web.header.HeaderWriterFilter@2ad5f3fa, org.springframework.security.web.authentication.logout.LogoutFilter@3f59fbd4, com.infernalwhaler.springbootblogrestapi.security.JwtAuthenticationFilter@3be4d06, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@641dc771, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1c9eb9d0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7ceee82c, org.springframework.security.web.session.SessionManagementFilter@1b12d678, org.springframework.security.web.access.ExceptionTranslationFilter@179dacd1, org.springframework.security.web.access.intercept.AuthorizationFilter@5ec6d7d]
+2025-08-29T12:05:35.537+02:00  INFO 47008 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-29T12:05:35.577+02:00  INFO 47008 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-29T12:05:35.586+02:00  INFO 47008 --- [restartedMain] c.i.s.SpringbootBlogRestApiApplication   : Started SpringbootBlogRestApiApplication in 5.426 seconds (process running for 6.104)
+2025-08-29T12:05:40.036+02:00  INFO 47008 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-29T12:05:40.036+02:00  INFO 47008 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-29T12:05:40.037+02:00  INFO 47008 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-29T12:05:40.048+02:00 DEBUG 47008 --- [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/signin
+2025-08-29T12:05:40.059+02:00 DEBUG 47008 --- [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T12:05:40.059+02:00 DEBUG 47008 --- [http-nio-8080-exec-1] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A69ABC73877FE682A3D33ACEDE4F222B
+2025-08-29T12:05:40.076+02:00 DEBUG 47008 --- [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/signin
+2025-08-29T12:05:40.783+02:00 DEBUG 47008 --- [http-nio-8080-exec-1] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+2025-08-29T12:06:48.330+02:00 DEBUG 47008 --- [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/posts
+2025-08-29T12:06:48.407+02:00 DEBUG 47008 --- [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/posts
+2025-08-29T12:06:48.459+02:00 DEBUG 47008 --- [http-nio-8080-exec-5] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.createPost(com.infernalwhaler.springbootblogrestapi.payload.PostDto); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T12:06:48.487+02:00 DEBUG 47008 --- [http-nio-8080-exec-5] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.createPost(com.infernalwhaler.springbootblogrestapi.payload.PostDto); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T12:07:12.536+02:00 DEBUG 47008 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/posts
+2025-08-29T12:07:12.537+02:00 DEBUG 47008 --- [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-08-29T12:07:12.538+02:00 DEBUG 47008 --- [http-nio-8080-exec-3] o.s.s.w.session.SessionManagementFilter  : Request requested invalid session id A69ABC73877FE682A3D33ACEDE4F222B
+2025-08-29T12:07:12.538+02:00 DEBUG 47008 --- [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/posts
+2025-08-29T12:09:39.322+02:00 DEBUG 47008 --- [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing DELETE /api/posts/11
+2025-08-29T12:09:39.331+02:00 DEBUG 47008 --- [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured DELETE /api/posts/11
+2025-08-29T12:09:39.334+02:00 DEBUG 47008 --- [http-nio-8080-exec-9] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.deletePost(java.lang.Long); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T12:09:39.336+02:00 DEBUG 47008 --- [http-nio-8080-exec-9] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.deletePost(java.lang.Long); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T12:09:57.408+02:00 DEBUG 47008 --- [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/posts
+2025-08-29T12:09:57.414+02:00 DEBUG 47008 --- [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/posts
+2025-08-29T12:09:57.415+02:00 DEBUG 47008 --- [http-nio-8080-exec-4] horizationManagerBeforeMethodInterceptor : Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.createPost(com.infernalwhaler.springbootblogrestapi.payload.PostDto); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T12:09:57.416+02:00 DEBUG 47008 --- [http-nio-8080-exec-4] horizationManagerBeforeMethodInterceptor : Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.infernalwhaler.springbootblogrestapi.controller.PostController.createPost(com.infernalwhaler.springbootblogrestapi.payload.PostDto); target is of class [com.infernalwhaler.springbootblogrestapi.controller.PostController]
+2025-08-29T13:39:56.283+02:00  WARN 47008 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=27m50s969ms176µs600ns).
+2025-08-29T13:44:23.413+02:00  INFO 47008 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29T13:44:23.417+02:00  INFO 47008 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-29T13:44:23.420+02:00  INFO 47008 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
