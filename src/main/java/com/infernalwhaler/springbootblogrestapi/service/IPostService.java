@@ -3,6 +3,8 @@ package com.infernalwhaler.springbootblogrestapi.service;
 import com.infernalwhaler.springbootblogrestapi.payload.PostDto;
 import com.infernalwhaler.springbootblogrestapi.payload.PostResponse;
 
+import java.util.List;
+
 /**
  * IPost Service
  *
@@ -55,4 +57,6 @@ public interface IPostService {
      * @param id of Object Long
      */
     void deletePostById(final Long id);
+
+    List<PostDto> findPostsByCategoryId(final Long categoryId);
 }

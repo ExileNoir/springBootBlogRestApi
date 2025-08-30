@@ -4,12 +4,13 @@ import com.infernalwhaler.springbootblogrestapi.payload.PostDto;
 import com.infernalwhaler.springbootblogrestapi.payload.PostResponse;
 import com.infernalwhaler.springbootblogrestapi.service.IPostService;
 import com.infernalwhaler.springbootblogrestapi.service.impl.PostServiceImpl;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
-import jakarta.validation.Valid;
+import java.util.List;
 
 
 /**
@@ -108,5 +109,19 @@ public class PostController {
     public ResponseEntity<String> deletePost(@PathVariable("id") final Long id) {
         postService.deletePostById(id);
         return new ResponseEntity<>("Post Deleted Successfully with id: '" + id + "'", HttpStatus.ACCEPTED);
+    }
+
+    /**
+     * find all PostsDto's by CategoryID
+     *
+     * @param categoryId of type Long
+     * @return ResponseEntity List of PostDto's
+     * @see IPostService#findPostsByCategoryId(Long)
+     * @see PostServiceImpl#findPostsByCategoryId(Long)
+     *
+     */
+    @GetMapping("/category/{id}")
+    public ResponseEntity<List<PostDto>> findPostsByCategoryId(@PathVariable("id") final Long categoryId) {
+        return new ResponseEntity<>(postService.findPostsByCategoryId(categoryId), HttpStatus.OK);
     }
 }

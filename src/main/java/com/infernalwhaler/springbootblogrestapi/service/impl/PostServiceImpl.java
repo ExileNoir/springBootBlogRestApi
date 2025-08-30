@@ -3,12 +3,13 @@ package com.infernalwhaler.springbootblogrestapi.service.impl;
 import com.infernalwhaler.springbootblogrestapi.controller.PostController;
 import com.infernalwhaler.springbootblogrestapi.exceptions.ResourceNotFoundException;
 import com.infernalwhaler.springbootblogrestapi.mapper.Mapper;
+import com.infernalwhaler.springbootblogrestapi.model.Category;
 import com.infernalwhaler.springbootblogrestapi.model.Post;
 import com.infernalwhaler.springbootblogrestapi.payload.PostDto;
 import com.infernalwhaler.springbootblogrestapi.payload.PostResponse;
+import com.infernalwhaler.springbootblogrestapi.repository.ICategoryRepository;
 import com.infernalwhaler.springbootblogrestapi.repository.IPostRepository;
 import com.infernalwhaler.springbootblogrestapi.service.IPostService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
@@ -32,12 +33,13 @@ import java.util.stream.Collectors;
 public class PostServiceImpl implements IPostService {
 
     private final IPostRepository postRepository;
+    private final ICategoryRepository categoryRepository;
     private final Mapper mapper;
 
 
-    @Autowired
-    public PostServiceImpl(IPostRepository repository, Mapper mapper) {
-        this.postRepository = repository;
+    public PostServiceImpl(IPostRepository postRepository, ICategoryRepository categoryRepository, Mapper mapper) {
+        this.postRepository = postRepository;
+        this.categoryRepository = categoryRepository;
         this.mapper = mapper;
     }
 
@@ -54,7 +56,12 @@ public class PostServiceImpl implements IPostService {
         if (postRepository.findByTitle(postDto.getTitle()).isPresent()) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Post with Title: '" + postDto.getTitle() + "' Already Exists");
         }
+
+        final Category category = getCategory(postDto.getCategoryId());
+
         final Post post = mapper.mapToPost(postDto);
+        post.setCategory(category);
+
         final Post newPost = postRepository.save(post);
         return mapper.mapToPostDto(newPost);
     }
@@ -124,13 +131,15 @@ public class PostServiceImpl implements IPostService {
         final Post postToUpdate = postRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Post", "id", id));
 
+        final Category category = getCategory(postDto.getCategoryId());
+
         postToUpdate.setTitle(postDto.getTitle());
         postToUpdate.setDescription(postDto.getDescription());
         postToUpdate.setContent(postDto.getContent());
+        ;
+        postToUpdate.setCategory(category);
 
-        final Post postUpdated = postRepository.save(postToUpdate);
-
-        return mapper.mapToPostDto(postUpdated);
+        return mapper.mapToPostDto(postRepository.save(postToUpdate));
     }
 
     /**
@@ -146,5 +155,28 @@ public class PostServiceImpl implements IPostService {
                 .orElseThrow(() -> new ResourceNotFoundException("Post", "id", id));
 
         postRepository.delete(postToDelete);
+    }
+
+    /**
+     * find all PostsDto's by CategoryID
+     *
+     * @param categoryId of type Long
+     * @return List of PostDto's
+     * @see IPostService#findPostsByCategoryId(Long)
+     *
+     */
+    @Override
+    public List<PostDto> findPostsByCategoryId(final Long categoryId) {
+        final Category category = getCategory(categoryId);
+
+        return postRepository.findByCategoryId(category.getId())
+                .stream()
+                .map(mapper::mapToPostDto)
+                .collect(Collectors.toList());
+    }
+
+    private Category getCategory(final Long categoryId) {
+        return categoryRepository.findById(categoryId)
+                .orElseThrow(() -> new ResourceNotFoundException("Category", "id", categoryId));
     }
 }

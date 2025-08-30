@@ -1,7 +1,9 @@
 package com.infernalwhaler.springbootblogrestapi.mapper;
 
+import com.infernalwhaler.springbootblogrestapi.model.Category;
 import com.infernalwhaler.springbootblogrestapi.model.Comment;
 import com.infernalwhaler.springbootblogrestapi.model.Post;
+import com.infernalwhaler.springbootblogrestapi.payload.CategoryDto;
 import com.infernalwhaler.springbootblogrestapi.payload.CommentDto;
 import com.infernalwhaler.springbootblogrestapi.payload.PostDto;
 import org.modelmapper.ModelMapper;
@@ -58,5 +60,25 @@ public class Mapper {
      */
     public CommentDto mapToCommentDto(final Comment comment) {
         return mapper.map(comment, CommentDto.class);
+    }
+
+    /**
+     * Mapper to Category
+     *
+     * @param categoryDto of Object categoryDto
+     * @return Category Object
+     */
+    public Category mapToCategory(final CategoryDto categoryDto) {
+        return mapper.map(categoryDto, Category.class);
+    }
+
+    /**
+     * Mapper to CategoryDto
+     *
+     * @param category of Object Category
+     * @return CategoryDto Object
+     */
+    public CategoryDto mapToCategoryDto(final Category category) {
+        return mapper.map(category, CategoryDto.class);
     }
 }

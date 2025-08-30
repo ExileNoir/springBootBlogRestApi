@@ -35,7 +35,6 @@ public class CommentController {
      * @param commentDto request body
      * @return ResponseEntity of CommentDto
      * @see ICommentService#createComment(Long, CommentDto)
-     * @see CommentServiceImpl#createComment(Long, CommentDto)
      */
     @PostMapping("{postId}/comments")
     public ResponseEntity<CommentDto> createCommentDto(@PathVariable("postId") final Long postId,
@@ -49,7 +48,6 @@ public class CommentController {
      * @param postId of Object Long, as verification of existing Post
      * @return ResponseEntity of CommentDtos
      * @see ICommentService#findCommentsByPostId(Long)
-     * @see CommentServiceImpl#findCommentsByPostId(Long)
      */
     @GetMapping("{postId}/comments")
     public ResponseEntity<List<CommentDto>> findCommentsByPostId(@PathVariable("postId") final Long postId) {
@@ -63,7 +61,6 @@ public class CommentController {
      * @param id     of Object long to retrieve the Comment
      * @return ResponseEntity of CommentDto
      * @see ICommentService#findCommentById(Long, Long)
-     * @see CommentServiceImpl#findCommentById(Long, Long)
      */
     @GetMapping("{postId}/comments/{id}")
     public ResponseEntity<CommentDto> findCommentById(@PathVariable("postId") final Long postId,
@@ -79,7 +76,6 @@ public class CommentController {
      * @param commentDto new content to update
      * @return ResponseEntity of updated CommentDto
      * @see ICommentService#updateComment(Long, Long, CommentDto)
-     * @see CommentServiceImpl#updateComment(Long, Long, CommentDto)
      */
     @PutMapping("{postId}/comments/{id}")
     public ResponseEntity<CommentDto> updateComment(@PathVariable("postId") final Long postId,
@@ -95,7 +91,6 @@ public class CommentController {
      * @param id     of Object long to retrieve the Comment
      * @return ResponseEntity  of Object String message
      * @see ICommentService#deleteComment(Long, Long)
-     * @see CommentServiceImpl#deleteComment(Long, Long)
      */
     @DeleteMapping("{postId}/comments/{id}")
     public ResponseEntity<String> deleteComment(@PathVariable("postId") final Long postId,

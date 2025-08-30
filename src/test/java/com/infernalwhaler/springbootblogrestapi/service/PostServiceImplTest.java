@@ -5,6 +5,7 @@ import com.infernalwhaler.springbootblogrestapi.payload.PostResponse;
 import com.infernalwhaler.springbootblogrestapi.exceptions.ResourceNotFoundException;
 import com.infernalwhaler.springbootblogrestapi.mapper.Mapper;
 import com.infernalwhaler.springbootblogrestapi.model.Post;
+import com.infernalwhaler.springbootblogrestapi.repository.ICategoryRepository;
 import com.infernalwhaler.springbootblogrestapi.repository.IPostRepository;
 import com.infernalwhaler.springbootblogrestapi.service.impl.PostServiceImpl;
 import org.junit.jupiter.api.BeforeEach;
@@ -37,6 +38,7 @@ import static org.mockito.Mockito.*;
 class PostServiceImplTest {
 
     private IPostRepository repository;
+    private ICategoryRepository categoryRepository;
     private Mapper mapper;
     private PostServiceImpl service;
 
@@ -45,7 +47,7 @@ class PostServiceImplTest {
     public void init() {
         repository = Mockito.mock(IPostRepository.class);
         mapper = new Mapper();
-        service = new PostServiceImpl(repository, mapper);
+        service = new PostServiceImpl(repository, categoryRepository, mapper);
     }
 
     @Test
@@ -85,8 +87,8 @@ class PostServiceImplTest {
         final PostResponse postResponse = service.findAllPosts(0, 5, "content", "asc");
 
         assertNotNull(postResponse);
-        assertEquals("AA", postResponse.getContent().get(0).getTitle());
-        assertEquals(2, postResponse.getContent().size());
+        assertEquals("AA", postResponse.content().get(0).getTitle());
+        assertEquals(2, postResponse.content().size());
     }
 
     @Test
