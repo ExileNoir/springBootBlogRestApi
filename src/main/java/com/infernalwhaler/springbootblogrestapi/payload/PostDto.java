@@ -1,6 +1,7 @@
 package com.infernalwhaler.springbootblogrestapi.payload;
 
 
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -17,6 +18,7 @@ import java.util.Set;
 
 @Data
 @NoArgsConstructor
+@Schema(description = "PostDto POJO")
 public class PostDto {
 
     private Long id;

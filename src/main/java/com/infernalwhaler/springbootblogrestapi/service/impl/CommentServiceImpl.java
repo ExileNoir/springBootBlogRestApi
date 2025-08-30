@@ -47,7 +47,7 @@ public class CommentServiceImpl implements ICommentService {
      * @param commentDto of Object CommentDto
      * @return CommentDto
      * @see ICommentService#createComment(Long, CommentDto)
-     * @see CommentController#createCommentDto(Long, CommentDto)
+     * @see CommentController#createComment(Long, CommentDto)
      */
     @Override
     public CommentDto createComment(final Long postId, final CommentDto commentDto) {
